@@ -1,6 +1,6 @@
 Django>=5.2
 gunicorn>=22.0
-uvicorn[standard]>=0.30
+uvicorn[standard]>=0.46.0
 dj-database-url>=2.1
 whitenoise[brotli]>=6.6
 django-axes>=6.0
