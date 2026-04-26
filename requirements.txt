@@ -8,6 +8,6 @@ psycopg[binary]>=3.2
 pywebpush
 cryptography
 
-reportlab>=4.0
+reportlab>=4.4.10
 
 openai>=1.30.0
