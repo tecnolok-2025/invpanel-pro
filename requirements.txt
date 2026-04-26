@@ -1,4 +1,4 @@
-Django>=5.2
+Django>=6.0.4
 gunicorn>=22.0
 uvicorn[standard]>=0.30
 dj-database-url>=2.1
